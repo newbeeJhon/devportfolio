@@ -1,0 +1,114 @@
+[
+  {
+    "name": "BCWealth.Org",
+    "desc": "Developed using MyGourmet.com with tailored code enhancements.",
+    "image": "bcwlth",
+    "category": "web",
+    "links": {
+      "view": "https://www.bcwealth.org",
+      "code": ""
+    }
+  },
+  {
+    "name": "LFF Travel",
+    "desc": "A Travel and Tours website created for my client using MyGourmet.com with custom code enhancements.",
+    "image": "lfft",
+    "category": "web",
+    "links": {
+      "view": "https://www.lfftravel.com",
+      "code": ""
+    }
+  },
+  {
+    "name": "YourQuickRoofers",
+    "desc": "A WordPress website developed for my client.",
+    "image": "qfr",
+    "category": "wordpress",
+    "links": {
+      "view": "https://yourquickroofers.com",
+      "code": ""
+    }
+  }, 
+  {
+    "name": "HomeAway4Rentals",
+    "desc": "A WordPress-based rental website for my client.",
+    "image": "har",
+    "category": "wordpress",
+    "links": {
+      "view": "https://homeaway4rentals.com/",
+      "code": ""
+    }
+  },
+  {
+    "name": "QuickFixCreditSolutions",
+    "desc": "A WordPress website developed for my client.",
+    "image": "qfx",
+    "category": "wordpress",
+    "links": {
+      "view": "https://quickfixcreditsolutions.com/",
+      "code": ""
+    }
+  }
+  ,
+  {
+    "name": "SoundMx Android",
+    "desc": " A sound mixing app based on AppInventor.",
+    "image": "android",
+    "category": "undroid",
+    "links": {
+      "view": "https://drive.google.com/drive/folders/1UAuxwt2FcMZ-zsshlWAJ3MRIFxwaBBO0?usp=sharing",
+      "code": ""
+    }
+  },
+  {
+    "name": "SMS Hub Android",
+    "desc": " A messaging app that uses GPS and used for texting and sending users current location to its recipient.",
+    "image": "android",
+    "category": "undroid",
+    "links": {
+      "view": "https://drive.google.com/drive/folders/1UAuxwt2FcMZ-zsshlWAJ3MRIFxwaBBO0?usp=sharing",
+      "code": ""
+    }
+  },
+  {
+    "name": "PaintKaChu Android",
+    "desc": "A simple drawing application that has Pikachu sound in it. ",
+    "image": "android",
+    "category": "undroid",
+    "links": {
+      "view": "https://drive.google.com/drive/folders/1UAuxwt2FcMZ-zsshlWAJ3MRIFxwaBBO0?usp=sharing",
+      "code": ""
+    }
+  }, 
+  {
+    "name": "MoleMash v1.1 Android",
+    "desc": "A simple tapping game where you click the coins you gain points but if tap on the wrong object points will be deducted. ",
+    "image": "android",
+    "category": "undroid",
+    "links": {
+      "view": "https://drive.google.com/drive/folders/1UAuxwt2FcMZ-zsshlWAJ3MRIFxwaBBO0?usp=sharing",
+      "code": ""
+    }
+  },
+  {
+    "name": "KidZ Android",
+    "desc": "KidZ is an app that made for Kids. Here they can learn and interact with letters and numbers with sounds. ",
+    "image": "android",
+    "category": "undroid",
+    "links": {
+      "view": "https://drive.google.com/drive/folders/1UAuxwt2FcMZ-zsshlWAJ3MRIFxwaBBO0?usp=sharing",
+      "code": ""
+    }
+  }
+  ,
+  {
+    "name": "eDrum Android",
+    "desc": "A simple drum app. ",
+    "image": "android",
+    "category": "undroid",
+    "links": {
+      "view": "https://drive.google.com/drive/folders/1UAuxwt2FcMZ-zsshlWAJ3MRIFxwaBBO0?usp=sharing",
+      "code": ""
+    }
+  }
+]
